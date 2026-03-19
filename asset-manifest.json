@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/repo-cucho-original/static/css/main.6fe0e81b.css",
+    "main.js": "/repo-cucho-original/static/js/main.150da7b0.js",
+    "static/js/453.2ed405ec.chunk.js": "/repo-cucho-original/static/js/453.2ed405ec.chunk.js",
+    "index.html": "/repo-cucho-original/index.html",
+    "main.6fe0e81b.css.map": "/repo-cucho-original/static/css/main.6fe0e81b.css.map",
+    "main.150da7b0.js.map": "/repo-cucho-original/static/js/main.150da7b0.js.map",
+    "453.2ed405ec.chunk.js.map": "/repo-cucho-original/static/js/453.2ed405ec.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6fe0e81b.css",
+    "static/js/main.150da7b0.js"
+  ]
+}
